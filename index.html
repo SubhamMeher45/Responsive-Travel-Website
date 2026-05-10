@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Travel Website</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <h2 class="logo">TRAVEL</h2>
+
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-btn">☰</label>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        
+        <a href="#places">Places</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+        <button class="search-btn" id="search-btn">Search</button>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <h1>Explore Incredible India</h1>
+      <p>Discover amazing destinations, adventures, and unforgettable experiences.</p>
+      <a href="#places" class="btn">Explore Now</a>
+    </div>
+  </section>
+
+<div class="search-overlay" id="search-overlay">
+  <div class="search-box">
+    <input type="text" id="search-input" placeholder="Search destinations..." autocomplete="off" />
+    <button class="search-close" id="search-close">&#10005;</button>
+  </div>
+  <div class="search-results" id="search-results"></div>
+</div>
+
+  <section class="places" id="places">
+    <div class="container">
+      <h2 class="section-title">Popular Places</h2>
+
+      <div class="place-grid">
+
+        <div class="place-card">
+          <img src="image/Taj Mahal.jpeg" alt="Taj Mahal">
+          <div class="place-info">
+            <h3>Taj Mahal</h3>
+            <p>Agra, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Jagannath Temple.jpeg" alt="Jagannath Temple">
+          <div class="place-info">
+            <h3>Jagannath Temple</h3>
+            <p>Puri, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Rishikesh.jpeg" alt="Rishikesh">
+          <div class="place-info">
+            <h3>Rishikesh</h3>
+            <p>Uttarakhand, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Shree Ram Temple.jpeg" alt="Shree Ram Temple">
+          <div class="place-info">
+            <h3>Shree Ram Temple</h3>
+            <p>Ayodhya,Uttar Pradesh, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+        
+        <div class="place-card">
+          <img src="image/Himalaya.jpeg" alt="Himalaya">
+          <div class="place-info">
+            <h3>Himalayas</h3>
+            <p>Himachal, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Kerala.jpeg" alt="Kerala">
+          <div class="place-info">
+            <h3>Kerala Backwaters</h3>
+            <p>Kerala, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Hawa Mahal.jpeg" alt="Hawa Mahal">
+          <div class="place-info">
+            <h3>Hawa Mahal</h3>
+            <p>Jaipur,Rajasthan, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Kedarnath.jpeg" alt="Kedarnath">
+          <div class="place-info">
+            <h3>Kedarnath</h3>
+            <p>Uttarakhand, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Tirupati.jpeg" alt="Tirupati">
+          <div class="place-info">
+            <h3>Tirupati</h3>
+            <p>Andhra Pradesh, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Somnath Temple.jpeg" alt="Somnath Temple">
+          <div class="place-info">
+            <h3>Somnath Temple</h3>
+            <p>Gujarat, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Badrinath.jpeg" alt="Badrinath">
+          <div class="place-info">
+            <h3>Badrinath</h3>
+            <p>Jaipur,Rajasthan, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Prayagraj.jpeg" alt="Prayagraj">
+          <div class="place-info">
+            <h3>Prayagraj</h3>
+            <p>Uttar Pradesh, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/tungnath temple.jpeg" alt="tungnath temple">
+          <div class="place-info">
+            <h3>tungnath temple</h3>
+            <p>Uttarakhand, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Ujjain.jpeg" alt="Ujjain">
+          <div class="place-info">
+            <h3>Ujjain</h3>
+            <p>Madhya Pradesh, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Varanasi.jpeg" alt="Varanasi">
+          <div class="place-info">
+            <h3>Varanasi</h3>
+            <p>Uttar Pradesh, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Vrindavan.jpeg" alt="Vrindavan">
+          <div class="place-info">
+            <h3>Vrindavan</h3>
+            <p>Uttar pradesh, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Red Fort.jpeg" alt="Red Fort">
+          <div class="place-info">
+            <h3>Red Fort</h3>
+            <p>New Delhi, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Qutub Minar.jpeg" alt="Qutub Minar">
+          <div class="place-info">
+            <h3>Qutub Minar</h3>
+            <p>New Delhi, India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Ladakh.jpeg" alt="Ladakh">
+          <div class="place-info">
+            <h3>Ladakh</h3>
+            <p>India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Dhanushkodi.jpeg" alt="Dhanushkodi">
+          <div class="place-info">
+            <h3>Dhanushkodi</h3>
+            <p>Tamil Nadu,India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Munnar.jpeg" alt="Munnar">
+          <div class="place-info">
+            <h3>Munnar</h3>
+            <p>Kerala,India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+
+        <div class="place-card">
+          <img src="image/Goa Beach.jpg" alt="Goa Beach">
+          <div class="place-info">
+            <h3>Goa Beach</h3>
+            <p>Goa,India</p>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-box">
+      <div>
+        <h2>Why Choose Us?</h2>
+        <p>
+          We provide the best travel packages with affordable pricing and
+          memorable experiences. Travel with comfort, safety and fun.
+        </p>
+        <a href="#contact" class="btn">Contact Us</a>
+      </div>
+
+      <div class="about-img">
+        <img src="image/travel.jpeg" alt="Travel">
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Travel Website | Made by Subham</p>
+  </footer>
+
+  <script src="javascript.js"></script>
+
+</body>
+</html>
